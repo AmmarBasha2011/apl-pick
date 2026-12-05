@@ -1,0 +1,20 @@
+{
+  "name": "pick",
+  "package": "pick",
+  "version": "1.0.0",
+  "title": "مكتبة pick — مكتبة pick للغة APL للغة APL",
+  "description": "مكتبة pick للغة APL. كلمات عربية للغة APL تلف حزمة pick.",
+  "entry": "pick_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pick"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pick"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pick"
+}

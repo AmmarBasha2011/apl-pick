@@ -3,7 +3,7 @@
  "package": "pick",
  "version": "1.0.0",
  "title": "مكتبة pick للغة APL",
- "description": "مكتبة pick للغة APL. كلمات عربية للغة APL تلف حزمة pick.",
+ "description": "اختيار خيار من الطرفية بواجهة بسيطة بأسماء عربية: الواجهات الخلفية والمفاتيح.",
  "entry": "pick_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
